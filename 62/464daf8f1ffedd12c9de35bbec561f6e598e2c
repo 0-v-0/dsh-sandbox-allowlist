@@ -1,0 +1,22 @@
+lib/client.js
+  h_c20d01481bad83 612-615
+lib/policy.mjs
+  h_c20d01481bad83 56,163-164
+lib/command-gate.mjs
+  h_c20d01481bad83 21,75,129-134,145
+lib/command-approval-gate.mjs
+  h_c20d01481bad83 32,147-150,153
+lib/command-rules.mjs
+  h_c20d01481bad83 39-64,233,237-238,273,276
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.5",
+  "base_commit_sha": "62464daf8f1ffedd12c9de35bbec561f6e598e2c",
+  "prompts": {},
+  "humans": {
+    "h_c20d01481bad83": {
+      "author": "0-v-0 <kduice@qq.com>"
+    }
+  }
+}
